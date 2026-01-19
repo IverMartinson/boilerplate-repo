@@ -7,7 +7,7 @@ main.bin: NAMEHERE.so LIBNAMEHERE.so
 	$(COMPILER) $(FLAGS_ALL) src/launch\ program/main.c -o builds/main.bin $(FLAGS_EXAMPLE) 
 
 NAMEHERE.so:
-	$(COMPILER) $(FLAGS_ALL) src/main/main.c -o builds/librasteriver.so $(FLAGS_LIB) 
+	$(COMPILER) $(FLAGS_ALL) src/main/main.c -o builds/NAMEHERE.so $(FLAGS_LIB) 
 
 LIBNAMEHERE.so:
 	cp src/libraries/libLIBNAMEHERE.so builds/
